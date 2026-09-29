@@ -113,8 +113,8 @@ const Footer = () => {
                     </a>
                   </li>
                   <li>
-                    <a href="tel:+918088980347" className="hover:text-primary transition-colors duration-300 flex items-center gap-2">
-                      <span className="text-blue-400">📞</span> +91 80889 80347
+                    <a href="tel:+919035999272" className="hover:text-primary transition-colors duration-300 flex items-center gap-2">
+                      <span className="text-blue-400">📞</span> +91  90359 99272
                     </a>
                   </li>
                   <li>
