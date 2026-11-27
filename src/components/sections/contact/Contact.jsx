@@ -52,16 +52,16 @@ const Contact = () => {
                 </div>
               </div>
               <div className="glass p-5 rounded-3xl flex items-start gap-4 hover:shadow-pink transition">
-                <FaMapMarkerAlt className="text-2xl text-pink-400 mt-1" />
+                <FaMapMarkerAlt className="text-2xl text-pink-400 mt-1 shrink-0" />
                 <div>
                   <p className="text-xs text-muted">Location</p>
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=Connect2Future+Krishna+Building+Near+Nirmithi+Kendra+Bogadi+2nd+Stage+Mysuru+Karnataka+570006"
+                    href="https://www.google.com/maps/search/?api=1&query=12.3152596,76.603467"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-white font-bold hover:text-primary transition text-sm"
                   >
-                    Connect2Future, Krishna Building, Near Nirmithi Kendra, Bogadi 2nd Stage, Mysuru, Karnataka 570006
+                    CONNECT2FUTURE, 2B, Second Floor, Sunsheer Apartments #80, Garudhachar Layout C Block, Next to Heritage Club North Gate, Vijayanagar 3rd Stage, Mysuru – 570030, Karnataka, India.
                   </a>
                 </div>
               </div>
@@ -71,7 +71,7 @@ const Contact = () => {
             <div className="glass p-2 rounded-3xl overflow-hidden h-[220px] md:h-[260px]">
               <iframe
                 title="Connect2Space Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3898.0901449305525!2d76.60385439678956!3d12.309716000000007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf7b0050ce1873%3A0xe6c2f3909d626076!2sConnect2future!5e0!3m2!1sen!2sin!4v1784274400038!5m2!1sen!2sin"
+                src="https://maps.google.com/maps?q=12.3152596,76.603467&hl=en&z=17&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, borderRadius: '20px' }}

@@ -124,12 +124,13 @@ const Footer = () => {
                   </li>
                   <li>
                     <a
-                      href="https://www.google.com/maps/search/?api=1&query=Connect2Future+Krishna+Building+Near+Nirmithi+Kendra+Bogadi+2nd+Stage+Mysuru+Karnataka+570006"
+                      href="https://www.google.com/maps/search/?api=1&query=12.3152596,76.603467"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hover:text-primary transition-colors duration-300 flex items-center gap-2"
+                      className="hover:text-primary transition-colors duration-300 flex items-start gap-2"
                     >
-                      <span className="text-cyan-400">📍</span> Mysuru, Karnataka, India
+                      <span className="text-cyan-400 shrink-0 mt-0.5">📍</span>
+                      <span>CONNECT2FUTURE, 2B, Second Floor, Sunsheer Apartments #80, Garudhachar Layout C Block, Next to Heritage Club North Gate, Vijayanagar 3rd Stage, Mysuru – 570030, Karnataka, India.</span>
                     </a>
                   </li>
                 </ul>
